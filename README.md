@@ -4,18 +4,20 @@
 
 **Cross-browser bookmark sync** — keep bookmarks in sync across Chrome, Firefox, Edge, and Safari using storage **you** control.
 
-Version **1.1.121**
+Version **1.1.122**
 
 [简体中文](README_cn.md)
 
 ---
 
-## What's new in v1.1.121
+## What's new in v1.1.122
 
 ```
-v1.1.121
+v1.1.122
 
-FIXED: S3, WebDAV, Gitea, and similar endpoints with a non-default port no longer fail host-permission checks on Safari and Firefox
+FIXED: A device that sat idle no longer brings old bookmarks back from the cloud. Bookmarks deleted or moved on another device stay deleted or moved
+FIXED: Renaming a bookmark on another device is now kept instead of being reverted
+IMPROVED: Sync keeps its last-synced reference more reliably when one of several cloud targets fails
 ```
 
 ---
@@ -31,7 +33,7 @@ Bookmarkora backs up and syncs your browser bookmarks to **your own** remote sto
 - **WebDAV** — Nextcloud, Synology NAS, or any WebDAV folder  
 - **S3-compatible** — AWS S3, Cloudflare R2, MinIO  
 
-**Extension highlights (v1.1.121)**
+**Extension highlights (v1.1.122)**
 
 - **Tools hub** — health panel, duplicates, broken links, snapshots, merge preview, version history, tab sessions  
 - Optional **end-to-end encryption** for remote bookmark files  
@@ -178,13 +180,12 @@ The Mac app offers the same sync actions for **Safari** bookmarks: upload, downl
 
 **Firefox:** Install from [Firefox Add-ons — Bookmarkora](https://addons.mozilla.org/firefox/addon/bookmarksync-cloud-sync/).
 
-For manual load (developer mode), get the latest packages (v1.1.121) from [dist/](dist/):
+For manual load (developer mode), get the latest packages (v1.1.122) from [dist/](dist/):
 
-- [Bookmarkora-1.1.121-chrome.zip](dist/Bookmarkora-1.1.121-chrome.zip) — Chrome / Chromium (unzip, load at `chrome://extensions`)
-- [Bookmarkora-1.1.121-firefox.xpi](dist/Bookmarkora-1.1.121-firefox.xpi) — Firefox (`about:debugging`, or install xpi)
-- [Bookmarkora-1.1.121-firefox.zip](dist/Bookmarkora-1.1.121-firefox.zip) — Firefox (same as xpi)
-- [Bookmarkora-1.1.121-edge.zip](dist/Bookmarkora-1.1.121-edge.zip) — Microsoft Edge (`edge://extensions`)
-- [Bookmarkora-1.1.121-macos.zip](dist/Bookmarkora-1.1.121-macos.zip) (unzip, then move Bookmarkora.app to Applications)
+- [Bookmarkora-1.1.122-chrome.zip](dist/Bookmarkora-1.1.122-chrome.zip) — Chrome / Chromium (unzip, load at `chrome://extensions`)
+- [Bookmarkora-1.1.122-firefox.xpi](dist/Bookmarkora-1.1.122-firefox.xpi) — Firefox (`about:debugging`, or install xpi)
+- [Bookmarkora-1.1.122-firefox.zip](dist/Bookmarkora-1.1.122-firefox.zip) — Firefox (same as xpi)
+- [Bookmarkora-1.1.122-edge.zip](dist/Bookmarkora-1.1.122-edge.zip) — Microsoft Edge (`edge://extensions`)
 
 Product screenshots: [screenshots/](screenshots/) (English at root, zh_CN/ for Chinese).
 

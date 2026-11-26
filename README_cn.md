@@ -4,18 +4,20 @@
 
 **跨浏览器书签云同步** — 在 Chrome、Firefox、Edge、Safari 之间同步书签，远程存储由**你自己**掌控。
 
-当前版本：**1.1.121**
+当前版本：**1.1.122**
 
 [English](README.md)
 
 ---
 
-## v1.1.121 更新说明
+## v1.1.122 更新说明
 
 ```
-v1.1.121
+v1.1.122
 
-修复：S3、WebDAV、Gitea 等端点带非默认端口时，Safari / Firefox 不再因 host 权限 pattern 非法而失败
+修复：久未同步的设备不再把旧书签带回云端；在其他设备删除或移动的书签会保持删除或移动
+修复：在其他设备重命名的书签不再被还原
+改进：多个云端目标中有一个失败时，同步仍能更稳地保存上次同步的参照
 ```
 
 ---
@@ -178,13 +180,12 @@ Mac 应用提供与扩展相同的 Safari 书签操作：上传、下载、合�
 
 **Firefox：** 请从 [Firefox 附加组件 — Bookmarkora](https://addons.mozilla.org/zh-CN/firefox/addon/bookmarksync-cloud-sync/) 安装。
 
-开发者模式或离线安装时，可从本仓库 [dist/](dist/) 获取最新安装包（当前 v1.1.121）：
+开发者模式或离线安装时，可从本仓库 [dist/](dist/) 获取最新安装包（当前 v1.1.122）：
 
-- [Bookmarkora-1.1.121-chrome.zip](dist/Bookmarkora-1.1.121-chrome.zip) — Chrome / Chromium（解压后在 `chrome://extensions` 加载）
-- [Bookmarkora-1.1.121-firefox.xpi](dist/Bookmarkora-1.1.121-firefox.xpi) — Firefox（`about:debugging` 临时加载，或从 zip 解压加载）
-- [Bookmarkora-1.1.121-firefox.zip](dist/Bookmarkora-1.1.121-firefox.zip) — Firefox 源码包格式（同 xpi）
-- [Bookmarkora-1.1.121-edge.zip](dist/Bookmarkora-1.1.121-edge.zip) — Microsoft Edge（`edge://extensions` 加载）
-- [Bookmarkora-1.1.121-macos.zip](dist/Bookmarkora-1.1.121-macos.zip)（解压后将 Bookmarkora.app 拖入「应用程序」）
+- [Bookmarkora-1.1.122-chrome.zip](dist/Bookmarkora-1.1.122-chrome.zip) — Chrome / Chromium（解压后在 `chrome://extensions` 加载）
+- [Bookmarkora-1.1.122-firefox.xpi](dist/Bookmarkora-1.1.122-firefox.xpi) — Firefox（`about:debugging` 临时加载，或从 zip 解压加载）
+- [Bookmarkora-1.1.122-firefox.zip](dist/Bookmarkora-1.1.122-firefox.zip) — Firefox 源码包格式（同 xpi）
+- [Bookmarkora-1.1.122-edge.zip](dist/Bookmarkora-1.1.122-edge.zip) — Microsoft Edge（`edge://extensions` 加载）
 
 产品截图见 [screenshots/](screenshots/)（英文根目录、zh_CN/ 中文）。
 
